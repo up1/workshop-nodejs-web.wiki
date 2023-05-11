@@ -5,7 +5,6 @@
 $sudo apt-get update
 
 $sudo apt install docker.io
-$sudo apt-get install docker-compose-plugin
 
 $sudo docker version
 $sudo docker run hello-world
